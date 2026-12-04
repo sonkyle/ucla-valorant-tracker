@@ -180,6 +180,10 @@
     "99235999-44db-4400-bef7-52e89246b4f7": {"t":1796368158198,"tier":24,"rr":20,"change":16,"before":24},
     "59ecbd83-68e3-4e8f-950c-2d081bd84d81": {"t":1796365239426,"tier":24,"rr":4,"change":-22,"before":24},
     "626444a1-21b2-49e2-8dc8-88e50d9e0b49": {"t":1796357107196,"tier":24,"rr":26,"change":-21,"before":24},
-    "9da45b87-5d5f-4fb8-a93f-bf9bf383c1f1": {"t":1796354895264,"tier":24,"rr":47,"change":17,"before":24}
+    "9da45b87-5d5f-4fb8-a93f-bf9bf383c1f1": {"t":1796354895264,"tier":24,"rr":47,"change":17,"before":24},
+    "790a7dfc-023a-4d41-b422-32f355cb85f2": {"t":1796378689534,"tier":24,"rr":0,"change":-20,"before":24,"protected":true},
+    "64776b16-4bc8-4b76-ba5e-0a2096f239a3": {"t":1796376740605,"tier":24,"rr":0,"change":-20,"before":24},
+    "3162ca7f-2b0b-4334-8ff4-89e06ba6ce35": {"t":1796374440319,"tier":24,"rr":16,"change":16,"before":24},
+    "bbf48612-88fe-4245-989b-81ccb67a4d02": {"t":1796370520176,"tier":24,"rr":0,"change":-20,"before":24}
   }
 }
