@@ -192,6 +192,8 @@
     "ba7b97a0-6235-462c-89e9-95cd8c0ae912": {"t":1796440478614,"tier":24,"rr":16,"change":-25,"before":24},
     "c225de84-d74c-41d3-8d8a-a445f450b958": {"t":1796437879349,"tier":24,"rr":41,"change":15,"before":24},
     "7cca93c6-29e4-42ae-a733-c10223a7aa9a": {"t":1796434946250,"tier":24,"rr":26,"change":15,"before":24},
-    "1bcc3b35-d0dc-4ad0-99f6-f4243571b1ab": {"t":1796428498859,"tier":24,"rr":11,"change":15,"before":23}
+    "1bcc3b35-d0dc-4ad0-99f6-f4243571b1ab": {"t":1796428498859,"tier":24,"rr":11,"change":15,"before":23},
+    "43661d2d-d097-451f-8498-3e19eab2b1c4": {"t":1796609627733,"tier":24,"rr":41,"change":11,"before":24},
+    "f26319f9-6ecc-45b6-911d-1dffb23fb931": {"t":1796607204725,"tier":24,"rr":30,"change":14,"before":24}
   }
 }
