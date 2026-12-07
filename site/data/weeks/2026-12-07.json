@@ -1,0 +1,6 @@
+{
+  "key": "2026-12-07",
+  "matches": [
+    {"id":"c81cbbf6-9ac1-4e24-8dbb-c972c4df1238","time":1796630509808,"queue":"competitive","queueName":"Competitive","map":"Summit","mapId":"756da597-416b-c0f2-f47b-afbdf28670bc","patch":"13.11","length":1720,"rounds":20,"lobby":10,"entries":[{"player":"player","team":"Blue","result":"W","us":13,"them":7,"agent":"Breach","agentId":"5f8d3a7f-467b-97f3-062c-13acf203c006","tier":24,"k":12,"d":15,"a":10,"acs":169,"adr":115,"hs":21,"rr":{"change":15}}]}
+  ]
+}
