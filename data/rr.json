@@ -120,7 +120,10 @@
     "7ff88d85-a18c-4edc-a2ba-eaf4f4d42d87": {"t":1793650881000,"tier":24,"rr":74,"change":-19},
     "078de610-d95b-4a16-b18d-8992e2f4ce9d": {"t":1793599906000,"tier":24,"rr":93,"change":16},
     "cd249561-0cd7-477d-91c4-c2c5ad992ef8": {"t":1793597564000,"tier":24,"rr":77,"change":16},
-    "f4f01d1d-54bc-4dc7-94a3-03147adb53f7": {"t":1795984692031,"tier":24,"rr":39,"change":18,"before":24,"refunded":19}
+    "f4f01d1d-54bc-4dc7-94a3-03147adb53f7": {"t":1795984692031,"tier":24,"rr":39,"change":18,"before":24,"refunded":19},
+    "edd583d4-9077-4d0a-be0b-de5abcebd925": {"t":1796706255094,"tier":24,"rr":17,"change":-20,"before":24},
+    "bd9074b9-cab3-4c77-b373-3ea98a06739a": {"t":1796704213105,"tier":24,"rr":37,"change":20,"before":24},
+    "16bf3ee6-369d-475d-8d9d-e8fa89d765d6": {"t":1796701820008,"tier":24,"rr":17,"change":-22,"before":24}
   },
   "7aa86a74-a87e-53f1-b4fa-918d2f851449": {
     "80ee0f1e-7644-47a3-9cc8-6b2cd4730fef": {"t":1795143722130,"tier":23,"rr":17,"change":17,"before":23},
@@ -202,6 +205,9 @@
     "80b83700-f54e-479b-a50b-243cc35c95b8": {"t":1796623970523,"tier":24,"rr":25,"change":-21,"before":24},
     "097dc741-f235-490d-b9cd-f0d3c2d97f05": {"t":1796615662670,"tier":24,"rr":46,"change":-17,"before":24},
     "892bb7d7-499b-4f90-abf7-42ece38ccf01": {"t":1796614512248,"tier":24,"rr":63,"change":11,"before":24},
-    "05794b38-f854-45e2-b788-cecb5192e1f2": {"t":1796611723695,"tier":24,"rr":52,"change":11,"before":24}
+    "05794b38-f854-45e2-b788-cecb5192e1f2": {"t":1796611723695,"tier":24,"rr":52,"change":11,"before":24},
+    "2110619b-cadb-4297-87ac-50526a79d8ad": {"t":1796734962353,"tier":24,"rr":58,"change":13,"before":24},
+    "5ee07278-9d11-4387-97a3-c5c44c5cedd4": {"t":1796733430441,"tier":24,"rr":45,"change":-26,"before":24},
+    "ff9b4145-e14e-4ad9-8a6f-81562260ffd4": {"t":1796731442425,"tier":24,"rr":71,"change":16,"before":24}
   }
 }
