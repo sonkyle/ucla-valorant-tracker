@@ -18,7 +18,8 @@
     "85c3c775-8179-48d4-b85e-f233bfeae2e0": {"t":1795668651717,"tier":23,"rr":30,"change":-19,"before":23},
     "98d77d8e-cffd-498e-a3aa-e9c327b3b5ec": {"t":1796425981067,"tier":23,"rr":28,"change":20,"before":23},
     "6ba638e5-1705-40d6-bc8e-69556ea0ee7b": {"t":1796689282863,"tier":23,"rr":0,"change":-20,"before":23},
-    "9a3ff3dc-9781-4ee5-8a23-752a97bb6c4e": {"t":1796686819491,"tier":23,"rr":10,"change":-18,"before":23}
+    "9a3ff3dc-9781-4ee5-8a23-752a97bb6c4e": {"t":1796686819491,"tier":23,"rr":10,"change":-18,"before":23},
+    "c41f2089-2a6d-4fa2-9ac3-a59fda5205fe": {"t":1796778504735,"tier":23,"rr":19,"change":19,"before":23}
   },
   "6de3fa4a-5f47-56b5-962b-89916121dd10": {
     "a4a03c87-f62d-46eb-9cbb-9ee38b56ef92": {"t":1795244181198,"tier":25,"rr":139,"change":13,"before":25},
@@ -123,7 +124,10 @@
     "f4f01d1d-54bc-4dc7-94a3-03147adb53f7": {"t":1795984692031,"tier":24,"rr":39,"change":18,"before":24,"refunded":19},
     "edd583d4-9077-4d0a-be0b-de5abcebd925": {"t":1796706255094,"tier":24,"rr":17,"change":-20,"before":24},
     "bd9074b9-cab3-4c77-b373-3ea98a06739a": {"t":1796704213105,"tier":24,"rr":37,"change":20,"before":24},
-    "16bf3ee6-369d-475d-8d9d-e8fa89d765d6": {"t":1796701820008,"tier":24,"rr":17,"change":-22,"before":24}
+    "16bf3ee6-369d-475d-8d9d-e8fa89d765d6": {"t":1796701820008,"tier":24,"rr":17,"change":-22,"before":24},
+    "ddde6678-47b2-4dd1-94a8-52e7d9ec69f5": {"t":1796789848851,"tier":24,"rr":70,"change":18,"before":24},
+    "427e5b02-fee0-40ca-ba74-dcc7e2635b4f": {"t":1796784242037,"tier":24,"rr":52,"change":18,"before":24},
+    "1a8af897-ea45-49fb-8ee0-f4d36959a9e9": {"t":1796781377084,"tier":24,"rr":34,"change":17,"before":24}
   },
   "7aa86a74-a87e-53f1-b4fa-918d2f851449": {
     "80ee0f1e-7644-47a3-9cc8-6b2cd4730fef": {"t":1795143722130,"tier":23,"rr":17,"change":17,"before":23},
@@ -209,6 +213,9 @@
     "2110619b-cadb-4297-87ac-50526a79d8ad": {"t":1796734962353,"tier":24,"rr":58,"change":13,"before":24},
     "5ee07278-9d11-4387-97a3-c5c44c5cedd4": {"t":1796733430441,"tier":24,"rr":45,"change":-26,"before":24},
     "ff9b4145-e14e-4ad9-8a6f-81562260ffd4": {"t":1796731442425,"tier":24,"rr":71,"change":16,"before":24},
-    "ab3b51dd-665a-4808-af66-fed567ac288a": {"t":1796737456936,"tier":24,"rr":37,"change":-21,"before":24}
+    "ab3b51dd-665a-4808-af66-fed567ac288a": {"t":1796737456936,"tier":24,"rr":37,"change":-21,"before":24},
+    "20df1053-3795-4913-8c61-6438486db31a": {"t":1796800865000,"tier":24,"rr":5,"change":-21,"before":24},
+    "e0ca3e75-f831-4fd0-b791-580863ad60b7": {"t":1796799546878,"tier":24,"rr":26,"change":-26,"before":24},
+    "46f01703-932c-44ff-ad3a-f9b631476ec4": {"t":1796790603265,"tier":24,"rr":52,"change":15,"before":24}
   }
 }
