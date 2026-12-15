@@ -1,4 +1,10 @@
 {
   "key": "2026-12-14",
-  "matches": []
+  "matches": [
+    {"id":"520cbe61-e8da-448a-baa5-fd58bc48caea","time":1797313854578,"queue":"competitive","queueName":"Competitive","map":"Bind","mapId":"2c9d57ec-4431-9c5e-2939-8f9ef6dd5cba","patch":"13.11","length":2559,"rounds":26,"lobby":10,"entries":[{"player":"player","team":"Red","result":"W","us":14,"them":12,"agent":"Yoru","agentId":"7f94d92c-4234-0a36-9646-3a87eb8b5c89","tier":24,"k":22,"d":20,"a":5,"acs":243,"adr":152,"hs":35,"rr":{"change":15}}]},
+    {"id":"fe115a1a-0fc7-436d-a36d-29251e4250cf","time":1797311092869,"queue":"competitive","queueName":"Competitive","map":"Abyss","mapId":"224b0a95-48b9-f703-1bd8-67aca101a61f","patch":"13.11","length":1976,"rounds":21,"lobby":10,"entries":[{"player":"player","team":"Red","result":"W","us":13,"them":8,"agent":"Sova","agentId":"320b2a48-4d9b-a075-30f1-1f93a9b638fa","tier":24,"k":17,"d":11,"a":4,"acs":223,"adr":148,"hs":23,"rr":{"change":16}}]},
+    {"id":"aeaec0e2-648c-4014-9aa6-8832d183e2d2","time":1797308794006,"queue":"deathmatch","queueName":"Deathmatch","map":"Corrode","mapId":"1c18ab1f-420d-0d8b-71d0-77ad3c439115","patch":"13.11","length":322,"rounds":1,"lobby":12,"entries":[{"player":"player","team":"4f51acdd-5b97-5d38-93f7-e474dd85045b","result":null,"us":null,"them":null,"agent":"Vyse","agentId":"efba5359-4016-a1e5-7626-b1ae76895940","tier":0,"k":28,"d":23,"a":2,"acs":8351,"adr":0,"hs":null,"rr":null}]},
+    {"id":"a4a3addd-4514-4ee5-a319-2eaafba56e74","time":1797308412830,"queue":"deathmatch","queueName":"Deathmatch","map":"Sunset","mapId":"92584fbe-486a-b1b2-9faa-39b0f486b498","patch":"13.11","length":433,"rounds":1,"lobby":12,"entries":[{"player":"player","team":"4f51acdd-5b97-5d38-93f7-e474dd85045b","result":null,"us":null,"them":null,"agent":"Raze","agentId":"f94c3b30-42be-e959-889c-5aa313dba261","tier":0,"k":29,"d":32,"a":4,"acs":8747,"adr":0,"hs":null,"rr":null}]},
+    {"id":"f13839ce-1b28-4536-b53d-3128daf78e28","time":1797291016783,"queue":"competitive","queueName":"Competitive","map":"Summit","mapId":"756da597-416b-c0f2-f47b-afbdf28670bc","patch":"13.11","length":1484,"rounds":15,"lobby":10,"entries":[{"player":"c43","team":"Blue","result":"W","us":13,"them":2,"agent":"Phoenix","agentId":"eb93336a-449b-9c1b-0a54-a891f7921d69","tier":23,"k":7,"d":8,"a":9,"acs":153,"adr":115,"hs":17,"rr":{"change":20}}]}
+  ]
 }
