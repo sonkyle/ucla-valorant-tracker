@@ -1,4 +1,6 @@
 {
   "key": "2026-12-28",
-  "matches": []
+  "matches": [
+    {"id":"cfbf8bce-7f11-4ece-80b9-388825a8046c","time":1798713159587,"queue":"hurm","queueName":"Team Deathmatch","map":"Drift","mapId":"2c09d728-42d5-30d8-43dc-96a05cc7ee9d","patch":"13.11","length":434,"rounds":1,"lobby":10,"entries":[{"player":"duv","team":"Blue","result":"W","us":100,"them":78,"agent":"Hush","agentId":"ddd5a15c-4fbe-42fa-3789-11a55ca5ee04","tier":0,"k":23,"d":28,"a":17,"acs":7076,"adr":4800,"hs":35,"rr":null}]}
+  ]
 }
